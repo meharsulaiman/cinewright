@@ -1,14 +1,14 @@
 <div align="center">
 
-<img src="docs/logo.svg" alt="OpenStudio logo" width="104" height="104" />
+<img src="docs/logo.svg" alt="Cinewright logo" width="104" height="104" />
 
-# OpenStudio
+# Cinewright
 
 ### An AI studio for video, images and voice, built for teams
 
 Direct a scene, make a portrait talk or turn a product photo into a video ad.
 
-![OpenStudio showing the Cinema, Marketing and Lipsync studios](docs/openstudio.jpg)
+![Cinewright showing the Cinema, Marketing and Lipsync studios](docs/openstudio.jpg)
 
 </div>
 
@@ -38,8 +38,8 @@ Direct a scene, make a portrait talk or turn a product photo into a video ad.
 You need Node.js 22 or later and npm.
 
 ```sh
-git clone https://github.com/meharsulaiman/open-studio.git
-cd open-studio
+git clone https://github.com/meharsulaiman/cinewright.git
+cd cinewright
 npm ci
 ```
 
@@ -109,4 +109,4 @@ Open [localhost:3000](http://localhost:3000), sign up and create an organization
 
 ## License
 
-[MIT](LICENSE) © 2026 Mehar Sulaiman. Includes code from [OpenStudio](https://github.com/code-with-antonio/open-studio) by Antonio Erdeljac, also MIT.
+[MIT](LICENSE) © 2026 Mehar Sulaiman

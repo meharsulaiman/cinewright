@@ -13,7 +13,7 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 Never code UI without a design. Every UI addition or change goes through three steps, in order:
 
 1. A Mobbin reference from Higgsfield for the screen or pattern.
-2. A Paper design in our "OpenStudio — AI Video MVP" file.
+2. A Paper design in our "Cinewright" file.
 3. The build, with shadcn.
 
 In the pull request, map each UI change to its Paper screen and its Mobbin reference.

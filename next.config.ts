@@ -22,7 +22,7 @@ const nextConfig: NextConfig = {
 
 export default withSentryConfig(nextConfig, {
   org: "enra-doo",
-  project: "openstudio-web",
+  project: "cinewright-web",
   // Uploads source maps when set; never commit it.
   authToken: process.env.SENTRY_AUTH_TOKEN,
   widenClientFileUpload: true,
