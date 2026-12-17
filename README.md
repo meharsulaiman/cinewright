@@ -1,10 +1,14 @@
 <div align="center">
 
+<img src="docs/logo.svg" alt="OpenStudio logo" width="104" height="104" />
+
 # OpenStudio
 
 ### An AI studio for video, images and voice, built for teams
 
 Direct a scene, make a portrait talk or turn a product photo into a video ad.
+
+![OpenStudio showing the Cinema, Marketing and Lipsync studios](docs/openstudio.jpg)
 
 </div>
 
