@@ -8,7 +8,7 @@
 
 Direct a scene, make a portrait talk or turn a product photo into a video ad.
 
-![Cinewright showing the Cinema, Marketing and Lipsync studios](docs/openstudio.jpg)
+![Cinewright's Explore page with the Cinema, Marketing and Lipsync studios](docs/cinewright.webp)
 
 </div>
 
